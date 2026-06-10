@@ -1,0 +1,342 @@
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section{
+
+  width:100%;
+
+  padding:120px 20px;
+
+  background:#000;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+/* =========================================
+   MAIN BOX
+========================================= */
+
+.about-box{
+
+  width:100%;
+
+  max-width:1200px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:space-between;
+
+  gap:80px;
+
+  padding:60px;
+
+  border:1px solid #222;
+
+  border-radius:32px;
+
+  background:#111;
+
+  overflow:hidden;
+
+  position:relative;
+}
+
+/* =========================================
+   LEFT SIDE
+========================================= */
+
+.about-left{
+
+  flex:1;
+}
+
+.about-mini-title{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  height:42px;
+
+  padding:0 20px;
+
+  border-radius:50px;
+
+  border:1px solid #2a2a2a;
+
+  background:#181818;
+
+  color:#8f8f8f;
+
+  font-size:12px;
+
+  letter-spacing:2px;
+
+  font-weight:600;
+
+  margin-bottom:30px;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.about-left h1{
+
+  color:#fff;
+
+  font-size:clamp(50px,7vw,90px);
+
+  line-height:.95;
+
+  font-weight:800;
+
+  letter-spacing:-3px;
+
+  margin-bottom:30px;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.about-left p{
+
+  color:#9f9f9f;
+
+  font-size:18px;
+
+  line-height:1.9;
+
+  max-width:600px;
+
+  margin-bottom:40px;
+}
+
+/* =========================================
+   STATS
+========================================= */
+
+/* .about-stats{
+
+  display:flex;
+
+  gap:50px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:50px;
+}
+
+.stat h3{
+
+  color:#fff;
+
+  font-size:42px;
+
+  margin-bottom:8px;
+
+  font-weight:700;
+}
+
+.stat span{
+
+  color:#777;
+
+  font-size:14px;
+} */
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.about-buttons{
+
+  display:flex;
+}
+
+.about-buttons button{
+
+  position:relative;
+
+  height:55px;
+
+  min-width:180px;
+
+  padding:0 30px;
+
+  border-radius:60px;
+
+  color:#fff;
+
+  font-size:14px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  overflow:hidden;
+
+  /* background:#1a1a1a; */
+  background:rgba(255,255,255,0.14);
+
+  border:1px solid #2c2c2c;
+
+  transition:.4s ease;
+}
+
+.about-buttons button::before{
+
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:-130%;
+
+  width:100%;
+  height:100%;
+
+  background:
+  linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,.25),
+    transparent
+  );
+
+  transition:.8s;
+}
+
+.about-buttons button:hover::before{
+
+  left:130%;
+}
+
+.about-buttons button:hover{
+
+  transform:
+  translateY(-5px);
+
+  background:#222;
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.about-right{
+
+  flex:1;
+
+  display:flex;
+
+  justify-content:center;
+}
+
+.about-right img{
+
+  width:100%;
+
+  max-width:420px;
+
+  height:550px;
+
+  object-fit:cover;
+
+  border-radius:28px;
+
+  border:1px solid #222;
+
+  transition:.5s ease;
+}
+
+.about-right img:hover{
+
+  transform:scale(1.03);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:992px){
+
+  .about-box{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+    gap:50px;
+
+    padding:40px;
+  }
+
+  .about-left p{
+
+    max-width:100%;
+  }
+
+  .about-stats{
+
+    justify-content:center;
+  }
+
+  .about-buttons{
+
+    justify-content:center;
+  }
+}
+
+@media(max-width:768px){
+
+  .about-section{
+
+    padding:80px 15px;
+  }
+
+  .about-box{
+
+    padding:25px;
+  }
+
+  .about-left h1{
+
+    font-size:48px;
+  }
+
+  .about-left p{
+
+    font-size:16px;
+  }
+
+  .about-right img{
+
+    max-width:320px;
+
+    height:420px;
+  }
+
+  .about-stats{
+
+    gap:30px;
+  }
+
+  .stat h3{
+
+    font-size:32px;
+  }
+
+  .about-buttons button{
+
+    width:100%;
+  }
+}

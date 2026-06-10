@@ -1,0 +1,42 @@
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+}
+
+.main-background{
+
+  min-height:100vh;
+
+  background: black;
+
+  /* background:
+
+  radial-gradient(
+    circle at top left,
+    rgba(255,255,255,0.12),
+    transparent 25%
+  ),
+
+  radial-gradient(
+    circle at bottom right,
+    rgba(255,255,255,0.08),
+    transparent 25%
+  ),
+
+  linear-gradient(
+    135deg,
+    #ffb347 0%,
+    #ff8c42 25%,
+    #ff6b1a 50%,
+    #ff7b00 75%,
+    #ff9500 100%
+  ); */
+
+  background-attachment:fixed;
+
+  overflow:hidden;
+}

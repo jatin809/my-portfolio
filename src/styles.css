@@ -1,0 +1,39 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:'Inter',sans-serif;
+
+  overflow-x:hidden;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+.logo,
+.nav-links li a,
+button{
+
+  font-family:'Poppins',sans-serif;
+}
+
+/* Paragraphs */
+
+p,
+span,
+label,
+input,
+textarea{
+
+  font-family:'Inter',sans-serif;
+}

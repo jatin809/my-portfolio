@@ -1,0 +1,332 @@
+/* =========================================
+   SKILLS SECTION
+========================================= */
+
+.skills-section {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 120px 5%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    overflow: hidden;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.skills-header {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+
+    opacity: 0;
+
+    transform: translateY(60px);
+
+    transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+/* ACTIVE ON SCROLL */
+
+.skills-header.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+.skills-header span {
+
+    color: rgba(255,255,255,0.45);
+
+    font-size: 22px;
+
+    letter-spacing: 4px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.skills-header h2 {
+
+    margin-top: 12px;
+
+    /* font-size: 70px; */
+    font-size:clamp(50px,7vw,90px);
+
+    line-height: 1;
+
+    color: white;
+
+    font-weight: 800;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================================
+   WRAPPER
+========================================= */
+
+.skills-wrapper {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    border-radius: 35px;
+
+    overflow: hidden;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* =========================================
+   COLUMN
+========================================= */
+
+.skills-column {
+
+    padding: 30px;
+
+    border-right:
+    1px solid rgba(255,255,255,0.08);
+}
+
+.skills-column:last-child {
+
+    border-right: none;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.column-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.column-title span {
+
+    color: rgba(255,255,255,0.4);
+
+    font-size: 22px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+.column-title p {
+
+    color: white;
+
+    font-size: 22px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================================
+   SKILL ITEM
+========================================= */
+
+.skill-item {
+
+    width: 100%;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 0 18px;
+
+    margin-bottom: 15px;
+
+    border-radius: 16px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: rgba(255,255,255,0.18);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    opacity: 0;
+
+    transform: translateY(60px);
+
+    transition:
+    opacity 0.8s ease,
+    transform 0.8s ease,
+    background 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+/* SHOW ON SCROLL */
+
+.skill-item.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+/* SHINE EFFECT */
+
+.skill-item::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.35),
+        transparent
+    );
+
+    transition: 0.7s ease;
+}
+
+/* ICON */
+
+.skill-item img {
+
+    width: 22px;
+
+    height: 22px;
+
+    object-fit: contain;
+
+    transition: 0.4s ease;
+}
+
+/* TEXT */
+
+.skill-item span {
+
+    color: white;
+
+    font-size: 14px;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.skill-item:hover {
+
+    transform: translateY(-5px);
+
+    background: rgba(255,255,255,0.24);
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,0.15);
+}
+
+.skill-item:hover::before {
+
+    left: 120%;
+}
+
+.skill-item:hover img {
+
+    transform:
+    rotate(-8deg)
+    scale(1.15);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:992px){
+
+    .skills-wrapper {
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+
+    .skills-column:nth-child(2){
+
+        border-right: none;
+    }
+}
+
+@media(max-width:768px){
+
+    .skills-section {
+
+        padding: 90px 5%;
+    }
+
+    .skills-header h2 {
+
+        font-size: 48px;
+    }
+
+    .skills-wrapper {
+
+        grid-template-columns: 1fr;
+    }
+
+    .skills-column {
+
+        border-right: none;
+
+        border-bottom:
+        1px solid rgba(255,255,255,0.08);
+    }
+
+    .skills-column:last-child {
+
+        border-bottom: none;
+    }
+}
